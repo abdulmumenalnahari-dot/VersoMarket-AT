@@ -16,7 +16,13 @@ class ProductDeatilsRepository extends Repository {
       required this.networkInfo,
       required this.localDataProvider});
 
-  Future<Either<Failure, dynamic>> getAllProductDeatils(String id) async {
+  final Map<String, ProductDeatilsModel> _cache = {};
+
+  Future<Either<Failure, dynamic>> getAllProductDeatils(String id, {bool forceRefresh = false}) async {
+    if (!forceRefresh && _cache.containsKey(id)) {
+      return Right(_cache[id]!);
+    }
+
     return await sendRequest(
         checkConnection: networkInfo.isConnected,
         remoteFunction: () async {
@@ -25,7 +31,7 @@ class ProductDeatilsRepository extends Repository {
             returnType: ProductDeatilsModel.init(),
             retrievedDataType: ProductDeatilsModel.init(),
           );
-          print(remoteData);
+          _cache[id] = remoteData; // Save to memory cache
           return remoteData;
         },
         getCacheDataFunction: () async {});

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "407217042335",
+    "project_id": "versomarket-45583",
+    "storage_bucket": "versomarket-45583.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407217042335:android:4342f82ecc1739de6fc3aa",
+        "android_client_info": {
+          "package_name": "com.Alnhari.stylemart"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "407217042335-ug15bdn374a3b5h32t0mimnsjsvnnvfi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.Alnhari.stylemart",
+            "certificate_hash": "4897bfb365b2cfc9cd426ac06cccfa8dcc1e39ab"
+          }
+        },
+        {
+          "client_id": "407217042335-j37olvng9cfrl75md4fmg3suq2uatuq2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJaOUcpxxuJT4vFSkylz3a03M0XrC6_q0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "407217042335-j37olvng9cfrl75md4fmg3suq2uatuq2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

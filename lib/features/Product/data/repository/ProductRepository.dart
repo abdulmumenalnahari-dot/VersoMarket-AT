@@ -28,6 +28,6 @@ class ProductRepository extends Repository {
 
           return remoteData;
         },
-        getCacheDataFunction: () async {});
+        getCacheDataFunction: null);
   }
 }

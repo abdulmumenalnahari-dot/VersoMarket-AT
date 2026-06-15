@@ -4,6 +4,7 @@ import 'dart:typed_data';
 import 'package:http/http.dart' as http;
 import './error/exceptions.dart';
 import './network/data_source_url.dart';
+import '../main.dart';
 
 class RemoteDataProvider {
   final http.Client client;
@@ -33,7 +34,7 @@ class RemoteDataProvider {
         'X-Requested-With': 'XMLHttpRequest',
         'Accept': 'application/json',
         'Content-Type': 'application/json',
-        'Authorization': 'Bearer zaCELgL.Omar_abdu-Af50DDqtlx_ibrahem_Ahmed',
+        'Authorization': 'Bearer $token',
         // "X-Encrypted-Hash": encrypter.toString(),
         // "id": id
       },
@@ -175,7 +176,7 @@ class RemoteDataProvider {
         'X-Requested-With': 'XMLHttpRequest',
         'Accept': 'application/json',
         'Content-Type': 'application/json',
-        'Authorization': 'Bearer zaCELgL.Omar_abdu-Af50DDqtlx_ibrahem_Ahmed',
+        'Authorization': 'Bearer $token',
       },
     );
 
@@ -271,7 +272,7 @@ class RemoteDataProvider {
     final response = await client.get(
       Uri.parse(DataSourceURL.baseUrl + url),
       headers: {
-        'Authorization': 'Bearer zaCELgL.Omar_abdu-Af50DDqtlx_ibrahem_Ahmed',
+        'Authorization': 'Bearer $token',
         'X-Requested-With': 'XMLHttpRequest',
         'Accept': 'application/json',
         "Accept-Language": "en-US,en",

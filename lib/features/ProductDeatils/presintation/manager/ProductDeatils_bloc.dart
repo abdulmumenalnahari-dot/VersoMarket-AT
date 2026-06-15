@@ -1,4 +1,3 @@
-import 'dart:async';
 import 'dart:developer';
 
 import 'package:bloc/bloc.dart';
@@ -14,27 +13,25 @@ part 'ProductDeatils_state.dart';
 class ProductDeatils_bloc
     extends Bloc<ProductDeatilsEvent, ProductDeatilsState> {
   final ProductDeatilsRepository repository;
-  ProductDeatils_bloc({required this.repository})
-      : super(ProductDeatilsInitial());
-  @override
-  Stream<ProductDeatilsState> mapEventToState(
-      ProductDeatilsEvent event) async* {
-    if (event is GetAllProductDeatils) {
-      yield ProductDeatilsLoading();
-      final failureOrData = await repository.getAllProductDeatils(event.id);
 
-      yield* failureOrData.fold(
-        (failure) async* {
-          log('yield is error');
-          yield ProductDeatilsError(errorMessage: mapFailureToMessage(failure));
-        },
-        (data) async* {
-          log('yield is loaded');
-          yield ProductDeatilsILoaded(
-            productDeatilsModel: data,
-          );
-        },
-      );
-    }
+  ProductDeatils_bloc({required this.repository})
+      : super(ProductDeatilsInitial()) {
+    on<GetAllProductDeatils>(_onGetProductDetails);
+  }
+
+  Future<void> _onGetProductDetails(
+      GetAllProductDeatils event, Emitter<ProductDeatilsState> emit) async {
+    emit(ProductDeatilsLoading());
+    final failureOrData = await repository.getAllProductDeatils(event.id, forceRefresh: event.forceRefresh);
+    failureOrData.fold(
+      (failure) {
+        log('product details error: ${mapFailureToMessage(failure)}');
+        emit(ProductDeatilsError(errorMessage: mapFailureToMessage(failure)));
+      },
+      (data) {
+        log('product details loaded: ${data.id}');
+        emit(ProductDeatilsILoaded(productDeatilsModel: data));
+      },
+    );
   }
 }

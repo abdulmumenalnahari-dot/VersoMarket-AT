@@ -1,15 +1,22 @@
 class ProductDeatilsModel {
   dynamic id, price, image, name, description, category, rating, reviews;
+  dynamic inStock; // true/false — null treated as true
+  dynamic sizes;   // List of sizes e.g. ["S","M","L","XL"] or null
+  List<dynamic>? images; // Multiple images if provided
 
-  ProductDeatilsModel(
-      {required this.id,
-      required this.price,
-      required this.name,
-      required this.reviews,
-      required this.description,
-      required this.category,
-      required this.rating,
-      required this.image});
+  ProductDeatilsModel({
+    required this.id,
+    required this.price,
+    required this.name,
+    required this.reviews,
+    required this.description,
+    required this.category,
+    required this.rating,
+    required this.image,
+    this.inStock,
+    this.sizes,
+    this.images,
+  });
 
   factory ProductDeatilsModel.fromJson(Map<String, dynamic> product) {
     return ProductDeatilsModel(
@@ -21,6 +28,9 @@ class ProductDeatilsModel {
       description: product['description'],
       category: product['category'],
       rating: product['rating'],
+      inStock: product['inStock'] ?? product['in_stock'] ?? product['stock'],
+      sizes: product['sizes'] ?? product['available_sizes'],
+      images: product['images'] ?? product['gallery'],
     );
   }
 
@@ -37,7 +47,9 @@ class ProductDeatilsModel {
         reviews: '',
         description: '',
         rating: '',
-        image: '');
+        image: '',
+        inStock: true,
+        sizes: null);
   }
 
   fromJsonList(List<dynamic> jsonList) {
@@ -55,6 +67,8 @@ class ProductDeatilsModel {
         'reviews': reviews,
         'category': category,
         'description': description,
-        'image': image
+        'image': image,
+        'inStock': inStock,
+        'sizes': sizes,
       };
 }

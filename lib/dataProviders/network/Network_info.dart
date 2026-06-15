@@ -10,6 +10,5 @@ class NetworkInfoImpl extends NetworkInfo {
   NetworkInfoImpl(this.connectionChecker);
 
   @override
-  Future<bool> get isConnected => connectionChecker.hasInternetAccess;
-  // Future<bool> get isConnected => Future.value(true);
+  Future<bool> get isConnected => Future.value(true);
 }

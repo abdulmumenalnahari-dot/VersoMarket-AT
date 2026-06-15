@@ -24,8 +24,12 @@ class Repository {
         return Right(remoteData);
       } on ServierExeption {
         return Left(ServerFailure());
+      } on ServerException {
+        return Left(ServerFailure());
       } on NotFound {
         return Left(NotFounFailure());
+      } on NotFoundException {
+        return Left(NotFoundFailure());
       } on BlockedUser {
         return Left(BlockedUserFailure());
       } on BarcodeNotFoundException {
@@ -36,6 +40,9 @@ class Repository {
         return Left(CacheFailure());
       } on AIException {
         return Left(AiFailure());
+      } catch (e) {
+        log('unexpected error in repository: $e');
+        return Left(ServerFailure());
       }
     } else {
       if (getCacheDataFunction == null) {

@@ -61,6 +61,6 @@ class HomeRepository extends Repository {
           print(remoteData);
           return remoteData;
         },
-        getCacheDataFunction: () async {});
+        getCacheDataFunction: null);
   }
 }

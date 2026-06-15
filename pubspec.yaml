@@ -35,7 +35,6 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
-  shared_preferences: ^2.2.3
   bloc: 7.2.0
   flutter_bloc:
   equatable:
@@ -49,6 +48,38 @@ dependencies:
   awesome_dialog: ^3.2.1
   carousel_slider: ^5.0.0
   introduction_screen: ^3.1.17
+  shared_preferences: ^2.5.5
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_messaging: ^15.1.4
+  firebase_analytics: ^11.3.3
+  firebase_crashlytics: ^4.2.3
+  firebase_storage: ^12.3.2
+  google_sign_in: ^6.2.1
+
+  # Image handling
+  image_picker: ^1.1.2
+
+  # Notifications & Deep Linking
+  flutter_local_notifications: ^18.0.1
+  app_links: ^6.3.2
+
+  # Secure Storage (for tokens)
+  flutter_secure_storage: ^9.2.2
+
+  # URL launching (email, phone, WhatsApp)
+  url_launcher: ^6.3.0
+
+  # SVG rendering
+  flutter_svg: ^2.0.10+1
+  cached_network_image: ^3.4.1
+  pdf: ^3.12.0
+  printing: ^5.14.3
+
+
 
 
 
@@ -77,7 +108,9 @@ flutter:
   # To add assets to your application, add an assets section, like this:
   assets:
      - assets/Images/
-     - assets/Json/
+     - assets/Json/Loding.json
+     - assets/svg/
+
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see
@@ -91,17 +124,19 @@ flutter:
   # "family" key with the font family name, and a "fonts" key with a
   # list giving the asset and other descriptors for the font. For
   # example:
-  # fonts:
-  #   - family: Schyler
-  #     fonts:
-  #       - asset: fonts/Schyler-Regular.ttf
-  #       - asset: fonts/Schyler-Italic.ttf
-  #         style: italic
-  #   - family: Trajan Pro
-  #     fonts:
-  #       - asset: fonts/TrajanPro.ttf
-  #       - asset: fonts/TrajanPro_Bold.ttf
-  #         weight: 700
-  #
-  # For details regarding fonts from package dependencies,
-  # see https://flutter.dev/custom-fonts/#from-packages
+  fonts:
+    - family: Ubuntu
+      fonts:
+        - asset: assets/ubuntu/Ubuntu-Regular.ttf
+          weight: 400
+        - asset: assets/ubuntu/Ubuntu-Light.ttf
+          weight: 300
+        - asset: assets/ubuntu/Ubuntu-Medium.ttf
+          weight: 500
+        - asset: assets/ubuntu/Ubuntu-Bold.ttf
+          weight: 700
+    - family: SFProRounded
+      fonts:
+        - asset: assets/ubuntu/SF-Pro-Rounded-Regular.ttf
+          weight: 400
+

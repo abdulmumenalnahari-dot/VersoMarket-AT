@@ -1,0 +1,501 @@
+{
+	"info": {
+		"_postman_id": "9b12c8d4-55f1-4a11-bc8c-2d4faef8e4b2",
+		"name": "Fieldwork & T-Fashion Combined API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Products & Auth (T-Fashion)",
+			"item": [
+				{
+					"name": "featured",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://backend-course-6tuu.onrender.com/api/products/featured",
+							"protocol": "https",
+							"host": [
+								"backend-course-6tuu",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"api",
+								"products",
+								"featured"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "products",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://backend-course-6tuu.onrender.com/api/products",
+							"protocol": "https",
+							"host": [
+								"backend-course-6tuu",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"api",
+								"products"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Categories",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://backend-course-6tuu.onrender.com/api/categories",
+							"protocol": "https",
+							"host": [
+								"backend-course-6tuu",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"api",
+								"categories"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "proudcts by categories",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://backend-course-6tuu.onrender.com/api/categories/electronics/products",
+							"protocol": "https",
+							"host": [
+								"backend-course-6tuu",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"api",
+								"categories",
+								"electronics",
+								"products"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "prouduct id ",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://backend-course-6tuu.onrender.com/api/products/3",
+							"protocol": "https",
+							"host": [
+								"backend-course-6tuu",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"api",
+								"products",
+								"3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"username\": \"example\",\r\n  \"password\": \"password123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://backend-course-6tuu.onrender.com/api/auth/login",
+							"protocol": "https",
+							"host": [
+								"backend-course-6tuu",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"api",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "register",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"username\": \"example\",\r\n  \"email\": \"example@example.com\",\r\n  \"password\": \"password123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://backend-course-6tuu.onrender.com/api/auth/register",
+							"protocol": "https",
+							"host": [
+								"backend-course-6tuu",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"api",
+								"auth",
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "carousel",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://backend-course-6tuu.onrender.com/api/carousel",
+							"protocol": "https",
+							"host": [
+								"backend-course-6tuu",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"api",
+								"carousel"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Cart (السلة)",
+			"item": [
+				{
+					"name": "Add to Cart",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"core_user_id\": 1,\n  \"core_product_id\": 45,\n  \"quantity\": 2\n}",
+							"options": { "raw": { "language": "json" } }
+						},
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/cart/add",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "cart", "add"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get User Cart",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/cart/1",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "cart", "1"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Wallet (المحفظة)",
+			"item": [
+				{
+					"name": "Charge Wallet",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"core_user_id\": 1,\n  \"amount\": 5000\n}",
+							"options": { "raw": { "language": "json" } }
+						},
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/wallet/charge",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "wallet", "charge"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Wallet Balance",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/wallet/balance/1",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "wallet", "balance", "1"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Orders (الطلبات)",
+			"item": [
+				{
+					"name": "Checkout Order",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"core_user_id\": 1,\n  \"payment_method\": \"wallet\",\n  \"shipping_address\": \"صنعاء، شارع الزبيري\"\n}",
+							"options": { "raw": { "language": "json" } }
+						},
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/orders/checkout",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "orders", "checkout"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Order History",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/orders/user/1",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "orders", "user", "1"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Reviews (التقييمات)",
+			"item": [
+				{
+					"name": "Add Review",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"core_user_id\": 1,\n  \"core_product_id\": 45,\n  \"rating\": 5,\n  \"comment\": \"المنتج ممتاز جداً!\"\n}",
+							"options": { "raw": { "language": "json" } }
+						},
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/reviews/add",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "reviews", "add"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "PDF (الفواتير)",
+			"item": [
+				{
+					"name": "Generate Invoice PDF",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/pdf/invoice/TRK-PLACEHOLDER",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "pdf", "invoice", "TRK-PLACEHOLDER"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Profile (الملف الشخصي)",
+			"item": [
+				{
+					"name": "Get Profile Data",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/profile/1",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "profile", "1"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Profile",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"full_name\": \"عبدالمؤمن النهاري\",\n  \"phone\": \"77xxxxxxx\"\n}",
+							"options": { "raw": { "language": "json" } }
+						},
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/profile/update/1",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "profile", "update", "1"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Promo Codes (قسائم التخفيض)",
+			"item": [
+				{
+					"name": "Validate Promo Code",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"code\": \"FASHION2026\"\n}",
+							"options": { "raw": { "language": "json" } }
+						},
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/promo/validate",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "promo", "validate"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Notifications (الإشعارات)",
+			"item": [
+				{
+					"name": "Get User Notifications",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/notifications/1",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "notifications", "1"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Loyalty System (نقاط الولاء)",
+			"item": [
+				{
+					"name": "Get Loyalty Points Balance",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/loyalty/points/1",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "loyalty", "points", "1"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Wishlist (قائمة الأمنيات)",
+			"item": [
+				{
+					"name": "Get Wishlist Items",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/wishlist/1",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "wishlist", "1"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Admin Dashboard (لوحة التحكم)",
+			"item": [
+				{
+					"name": "Get System Overview Stats",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://fieldwork-1.onrender.com/api/admin/stats",
+							"protocol": "https",
+							"host": ["fieldwork-1", "onrender", "com"],
+							"path": ["api", "admin", "stats"]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

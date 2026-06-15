@@ -1,0 +1,16 @@
+<svg width="200" height="200" viewBox="0 0 200 200"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <!-- الفقاعة الخلفية (رمادية شبه شفافة) -->
+  <g fill="#8a8a8a" fill-opacity="0.5">
+    <circle cx="120" cy="90" r="55" />
+    <path d="M135 130 L155 165 L125 145 Z" />
+  </g>
+
+  <!-- الفقاعة الأمامية (بيضاء) -->
+  <g fill="#ffffff">
+    <circle cx="75" cy="120" r="40" />
+    <path d="M60 150 L60 175 L80 155 Z" />
+  </g>
+
+</svg>
